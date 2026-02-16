@@ -37,6 +37,18 @@
       <input type="range" id="maxRadius" min="60" max="300" value="120">
     </div>
 
+    <div class="section-label">Fills</div>
+
+    <div class="control-group">
+      <label>Fill threshold <span class="val" id="fillThresholdVal"></span></label>
+      <input type="range" id="fillThreshold" min="30" max="150" value="80">
+    </div>
+
+    <div class="control-group">
+      <label>Gap bubbles <span class="val" id="gapBubblesVal"></span></label>
+      <input type="range" id="gapBubbles" min="0" max="40" value="15">
+    </div>
+
     <div class="section-label">Contours</div>
 
     <div class="control-group">
@@ -69,8 +81,13 @@
     <div class="section-label">Colors</div>
 
     <div class="control-group">
-      <label>Background</label>
-      <input type="color" id="bgColor" value="#5f9ea0">
+      <label>Background (gaps)</label>
+      <input type="color" id="bgColor" value="#ffffff">
+    </div>
+
+    <div class="control-group">
+      <label>Fill color</label>
+      <input type="color" id="fillColor" value="#5f9ea0">
     </div>
 
     <div class="control-group">
@@ -80,7 +97,7 @@
 
     <div class="control-group">
       <label>Light color</label>
-      <input type="color" id="lightColor" value="#f0ece4">
+      <input type="color" id="lightColor" value="#ffffff">
     </div>
 
     <div class="section-label">Shadow Layer</div>
@@ -126,17 +143,18 @@
     </div>
 
     <div class="section-label">Export Combined</div>
-
     <button class="export-btn primary" id="exportSVG">Export SVG</button>
     <button class="export-btn" id="exportPNG">Export PNG</button>
 
-    <div class="section-label">Export Shadow Layer</div>
+    <div class="section-label">Export Fill Layer</div>
+    <button class="export-btn" id="exportFillSVG">Fill SVG</button>
+    <button class="export-btn" id="exportFillPNG">Fill PNG</button>
 
+    <div class="section-label">Export Shadow Layer</div>
     <button class="export-btn" id="exportShadowSVG">Shadow SVG</button>
     <button class="export-btn" id="exportShadowPNG">Shadow PNG</button>
 
     <div class="section-label">Export Light Layer</div>
-
     <button class="export-btn" id="exportLightSVG">Light SVG</button>
     <button class="export-btn" id="exportLightPNG">Light PNG</button>
   </div>
